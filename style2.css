@@ -1,0 +1,251 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Jomhuria&family=Lilita+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Jersey+10&family=Jomhuria&family=League+Gothic&family=Lilita+One&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{ --background-color: #Ffff;
+  --text-color: #000;
+  --link-color: #000;
+}
+
+.dark-mode{ --background-color: #000;
+  --text-color: #fff;
+--link-color: #fff;}
+
+*{ margin: 0;
+box-sizing: border-box;
+padding: 0;
+}
+
+body{ background-color: var(--background-color);
+width: 90%;
+height: 100vh;
+transition: background 0.3s, color 0.3s;
+}
+
+@media (max-width: 1024px) {
+  body {
+    font-size: 14px;  
+    padding: 10px;    
+  }
+}
+
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  body {
+    font-size: 16px;
+    padding: 20px;
+  }
+}
+
+
+@media (min-width: 1441px) {
+  body {
+    font-size: 18px; 
+    padding: 40px;    
+    max-width: 1600px;
+    margin: 0 auto;   
+  }
+}
+
+nav { display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px 40px;} 
+
+
+nav ul {
+  list-style-type: none; 
+  margin: 0;
+  gap: 25px;
+  padding: 0;
+  display: flex; 
+  
+}
+
+nav li a {
+  text-decoration: none; 
+  color: var(--link-color);
+  padding: 10px 15px; 
+  display: block; 
+  font-family: 'Jomhuria',serif;
+  font-size: 30px;}
+
+#rosa{ background-color: pink;
+width: 95%;
+display: flex;
+margin-left: 10%;
+justify-content: space-between;}
+
+#quem{ font-family: 'Jomhuria',serif;
+  color: #FF3458;
+  font-size: 105px;
+  text-align: center;
+margin-left: -21%;}
+
+  #soueu{ color: var(--text-color);
+  font-family: "Dancing Script", cursive;
+  font-size: 73px;
+  margin-left: 43%;
+  margin-top: -5%;}
+
+#textoPrincipal{text-align: center;
+  font-size: 20px;
+  margin-top: 2%; 
+color: var(--text-color);}
+
+  span{ color: #FF3458;}
+
+  #portifolioeu{width: 20%;
+  margin-left: 40%;
+    margin-top: 1%;  }
+
+    #citacao{ margin-left: 25%;
+  font-size: 20px;
+  color: var(--text-color);
+
+}
+    
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+  
+@media (max-width: 550px) { 
+
+
+  body {
+padding: 0;
+margin: 0;
+}
+
+header {
+position: relative;
+text-align: center;
+padding-top: 10px;
+}
+
+
+nav {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+padding: 0;
+}
+
+nav ul {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 8px;
+padding: 0;
+margin: 0;
+}
+
+nav li {
+list-style: none;
+}
+
+nav li a {
+font-size: 18px;
+padding: 5px;
+color: var(--link-color);
+text-decoration: none;
+}
+
+#quem{ font-family: 'Jomhuria',serif;
+  color: #FF3458;
+  font-size: 80px;
+  text-align: center;
+margin-left: -21%;
+margin-top: 20%;}
+
+  #soueu{ color: var(--text-color);
+  font-family: "Dancing Script", cursive;
+  font-size: 40px;
+  margin-left: 43%;
+  margin-top:-10%}
+
+#textoPrincipal{text-align: center;
+  font-size: 15px;
+  margin-top: 2%; 
+color: var(--text-color);
+margin-left: 5%;}
+
+  span{ color: #FF3458;}
+
+  #portifolioeu{width: 20%;
+  margin-left: 43%;
+    margin-top: 5%;  }
+
+    #citacao{ margin-left: 20%;
+  font-size: 15px;
+  color: var(--text-color);
+margin-top: 15%;}
+
+button, .btn {
+display: block;
+margin: 10px auto;
+font-size: 14px;
+padding: 8px 16px;
+
+ }
+}
